@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiment GIF Showcase</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.5;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    p {
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Experiment Results</h1>
+  <p>Three experiment demos shown as looping GIFs.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Experiment 1</h2>
+      <img src="custom.gif" alt="Experiment 1 GIF">
+      <p>Short description of what this experiment shows.</p>
+    </div>
+
+    <div class="card">
+      <h2>Experiment 2</h2>
+      <img src="random.gif" alt="Experiment 2 GIF">
+      <p>Short description of what this experiment shows.</p>
+    </div>
+
+    <div class="card">
+      <h2>Experiment 3</h2>
+      <img src="2.5.gif" alt="Experiment 3 GIF">
+      <p>Short description of what this experiment shows.</p>
+    </div>
+  </div>
+</body>
+</html>
